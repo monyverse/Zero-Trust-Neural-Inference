@@ -1,6 +1,10 @@
-# ZeroTrust Neural Inference
+# Zero Trust Neural Inference
+
+☣️ vibecoded\*
 
 A cryptographically secure system for private neural network inference without trusting compute providers.
+
+Do not use this for anything important, it's not ready for production.
 
 ## Problem Statement
 
@@ -159,3 +163,7 @@ MIT License - Use at your own risk. This is experimental software.
 **This system prioritizes privacy over performance.** It's designed for scenarios where data sensitivity outweighs latency concerns. For most applications, the performance penalty will be prohibitive.
 
 The cryptographic guarantees are only as strong as the implementation and the underlying mathematical assumptions. Formal security proofs are still in progress.
+
+## AI Safety
+
+\*Let's just agree to use ☣️ also for AI-related existential hazards, nice symbol we can steal for short-term gains in this very important for the far future century
